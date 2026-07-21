@@ -34,13 +34,4 @@ I build software end to end — from the database schema to the interface on top
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=wildanre&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wildanre&layout=compact&hide_border=true&langs_count=8" alt="Top languages" />
-</div>
-
----
-
 <div align="center"><sub>Full portfolio → <a href="https://danustaif.my.id">danustaif.my.id</a></sub></div>
