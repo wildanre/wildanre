@@ -1,74 +1,46 @@
-# Hey there! 👋 I'm Wildan
+# Muhammad Wildanu Staifen
 
-### 🎓 Student | 🚀 Web3 Enthusiast | 💻 Full-Stack Developer
+**Full-Stack Engineer** · Yogyakarta, Indonesia
+🌐 [danustaif.my.id](https://danustaif.my.id) · 💼 [LinkedIn](https://www.linkedin.com/in/muhammad-wildanu-staifen) · ✉️ [mw18804@gmail.com](mailto:mw18804@gmail.com)
 
-Welcome to my GitHub! I'm passionate about building innovative solutions at the intersection of web development and blockchain technology.
+I build software end to end — from the database schema to the interface on top. **Go**, **Node.js**, and **Python** on the backend; **React** and **Next.js** on the client. 3× hackathon winner, currently **open to Software Engineer roles**.
+
+---
+
+## 🏆 Recognition
+
+- 🥈 **2nd Place** — [EDU Chain Hackathon 2025](https://medium.com/edu-chain/semester-3-hackathon-winners-7d5905b1db14) · built **Caer**, a cross-chain lending & borrowing protocol
+- 🥉 **3rd Place** — [Kaia Wave Hackathon 2025](https://dorahacks.io/hackathon/kaia-stablecoin-summer/winner) · built **Senja**, a cross-chain stablecoin lending protocol
+- 🎓 16 Dicoding certifications · GPA 3.68 / 4.00 · Informatics, Universitas Amikom Yogyakarta
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Senja**](https://github.com/orgs/SenjaLabs/repositories) 🥉 | Cross-chain stablecoin lending & borrowing, with a dedicated indexing layer so the UI never waits on slow chain reads | Solidity · LayerZero · Ponder · Next.js |
+| [**Caer**](https://github.com/ahmadstiff/caer-fi) 🥈 | Cross-chain lending against collateral held on another network — contracts, REST API, and client end to end | Solidity · Hyperlane · Express · Next.js |
+| [**LoanSight**](https://github.com/wildanre/loan_approved) | ML loan-eligibility platform comparing four classification models, results in plain language | Python · FastAPI · Scikit-learn · React |
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Frontend:**  
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-
-**Backend:**  
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Web3 & Blockchain:**  
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
-![Ponder](https://img.shields.io/badge/Ponder-FF6B6B?style=for-the-badge)
-![Goldsky](https://img.shields.io/badge/Goldsky-FFD700?style=for-the-badge)
-
----
-
-## 🎯 Featured Projects
-
-- [**Ibran Finance**](https://github.com/Ibran-Finance/ibran-ponder) — DeFi innovation with advanced indexing capabilities.
-- [**Book API (Go)**](https://github.com/wildanre/book-api-go) — A robust REST API showcasing clean Go architecture.
-- [**MbelFi**](https://github.com/ghozzza/MbelFi) — Collaborative Web3 project.
-- [**Ponder Etherlink**](https://github.com/wildanre/ponder-etherlink) — Blockchain indexing with Ponder.
+**Languages** &nbsp;Go · TypeScript · JavaScript · Python · SQL · Solidity
+**Backend** &nbsp;Node.js · Express · Hono · FastAPI · Go (Gin) · REST · WebSocket · JWT
+**Frontend** &nbsp;React · Next.js · Tailwind CSS · TanStack Query · Zustand · Zod
+**Data & DevOps** &nbsp;PostgreSQL · Prisma · Drizzle · Docker · GitHub Actions · Vercel · AWS
 
 ---
 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=wildanre&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wildanre&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=wildanre&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wildanre&layout=compact&hide_border=true&langs_count=8" alt="Top languages" />
 </div>
 
 ---
 
-## 🚀 Currently Learning
-
-- Advanced Web3 development patterns
-- Blockchain indexing and data analytics
-- Scalable backend architectures
-- Smart contract optimization
-
----
-
-## 💡 Fun Facts
-
-- 🎓 Always eager to learn new technologies
-- 🔗 Passionate about the future of decentralized web
-- 🛠️ Love building things that solve real problems
-- 🌍 Believer in open-source collaboration
-
----
-
-## 📫 Connect with Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wildanre)
-
----
-
-<div align="center">
-  <i>⭐️ From [wildanre](https://github.com/wildanre) — Building the future, one commit at a time!</i>
-</div>
+<div align="center"><sub>Full portfolio → <a href="https://danustaif.my.id">danustaif.my.id</a></sub></div>
